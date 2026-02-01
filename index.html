@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mandem Mart</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-gradient-to-b from-gray-50 to-gray-100" style="font-family: 'Poppins', sans-serif;">
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="bg-white/80 backdrop-blur sticky top-0 z-50 shadow-sm">
+    <nav class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+
+      <!-- Logo -->
+      <h1 class="text-2xl font-extrabold bg-gradient-to-r from-green-500 via-emerald-500 to-lime-400 bg-clip-text text-transparent tracking-wide">
+        Mandem Mart
+      </h1>
+
+      <!-- Search -->
+      <input
+        type="text"
+        placeholder="Search the mandem essentials..."
+        class="hidden md:block w-1/2 px-4 py-2 rounded-full border border-gray-300 focus:outline-none focus:ring-2 focus:ring-green-400"
+      >
+
+      <!-- Icons -->
+      <div class="flex items-center gap-5 text-xl text-gray-700">
+        <i class="fa-regular fa-user cursor-pointer hover:text-green-600 transition"></i>
+        <i class="fa-regular fa-heart cursor-pointer hover:text-green-600 transition"></i>
+        <i class="fa-solid fa-cart-shopping cursor-pointer hover:text-green-600 transition"></i>
+      </div>
+
+    </nav>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <section class="max-w-7xl mx-auto px-6 py-10">
+    <div class="rounded-2xl p-10 grid md:grid-cols-2 items-center
+                bg-gradient-to-r from-green-200 via-emerald-100 to-lime-100">
+
+      <!-- Text -->
+      <div>
+        <span class="inline-block mb-3 px-4 py-1 text-sm rounded-full bg-green-600 text-white">
+          New in town 🔥
+        </span>
+
+        <h2 class="text-4xl md:text-5xl font-extrabold leading-tight mb-4">
+          Fresh gear <br>
+          <span class="text-green-700">for your kitchen</span>
+        </h2>
+
+        <p class="mb-6 text-gray-700 text-lg">
+          First order? No delivery ting. Mandem got you.
+        </p>
+
+        <button class="bg-green-600 hover:bg-green-700 transition text-white px-8 py-3 rounded-full font-semibold shadow-lg">
+          Shop Now
+        </button>
+      </div>
+
+      <!-- Image -->
+      <img
+        src="https://themewagon.github.io/freshcart/assets/images/slider/slide-1.jpg"
+        alt="Groceries"
+        class="w-full mt-8 md:mt-0 drop-shadow-xl"
+      >
+    </div>
+  </section>
+
+  <!-- ================= CATEGORIES ================= -->
+  <section class="max-w-7xl mx-auto px-6 py-8">
+    <h3 class="text-2xl font-bold mb-6">
+      Shop by Categories
+    </h3>
+
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-6">
+      <div class="bg-white p-5 rounded-xl shadow hover:-translate-y-1 hover:shadow-lg transition text-center">🥕 Vegetables</div>
+      <div class="bg-white p-5 rounded-xl shadow hover:-translate-y-1 hover:shadow-lg transition text-center">🍌 Fruits</div>
+      <div class="bg-white p-5 rounded-xl shadow hover:-translate-y-1 hover:shadow-lg transition text-center">🍿 Snacks</div>
+      <div class="bg-white p-5 rounded-xl shadow hover:-translate-y-1 hover:shadow-lg transition text-center">🥤 Beverages</div>
+      <div class="bg-white p-5 rounded-xl shadow hover:-translate-y-1 hover:shadow-lg transition text-center">🥛 Dairy</div>
+      <div class="bg-white p-5 rounded-xl shadow hover:-translate-y-1 hover:shadow-lg transition text-center">🥖 Bakery</div>
+    </div>
+  </section>
+
+  <!-- ================= PRODUCTS ================= -->
+  <section class="max-w-7xl mx-auto px-6 py-8">
+    <h3 class="text-2xl font-bold mb-6">
+      Popular Products
+    </h3>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
+
+      <!-- Product Card -->
+      <div class="bg-white p-5 rounded-2xl shadow hover:shadow-xl hover:-translate-y-1 transition">
+        <img src="https://themewagon.github.io/freshcart/assets/images/products/product-img-1.jpg" class="rounded-lg mb-4">
+        <h4 class="font-semibold">Alu Bhujia</h4>
+        <p class="text-green-600 font-bold mt-1">$2.99</p>
+        <button class="mt-4 w-full bg-green-600 hover:bg-green-700 transition text-white py-2 rounded-full">
+          Add to Cart
+        </button>
+      </div>
+
+      <div class="bg-white p-5 rounded-2xl shadow hover:shadow-xl hover:-translate-y-1 transition">
+        <img src="https://themewagon.github.io/freshcart/assets/images/products/product-img-2.jpg" class="rounded-lg mb-4">
+        <h4 class="font-semibold">Digestive for your Digestion</h4>
+        <p class="text-green-600 font-bold mt-1">$1.49</p>
+        <button class="mt-4 w-full bg-green-600 hover:bg-green-700 transition text-white py-2 rounded-full">
+          Add to Cart
+        </button>
+      </div>
+
+      <div class="bg-white p-5 rounded-2xl shadow hover:shadow-xl hover:-translate-y-1 transition">
+        <img src="https://themewagon.github.io/freshcart/assets/images/products/product-img-3.jpg" class="rounded-lg mb-4">
+        <h4 class="font-semibold">Your Chick’s Favourite</h4>
+        <p class="text-green-600 font-bold mt-1">$1.99</p>
+        <button class="mt-4 w-full bg-green-600 hover:bg-green-700 transition text-white py-2 rounded-full">
+          Add to Cart
+        </button>
+      </div>
+
+      <div class="bg-white p-5 rounded-2xl shadow hover:shadow-xl hover:-translate-y-1 transition">
+        <img src="https://themewagon.github.io/freshcart/assets/images/products/product-img-4.jpg" class="rounded-lg mb-4">
+        <h4 class="font-semibold">LAYS Bada Dhamaka</h4>
+        <p class="text-green-600 font-bold mt-1">$3.25</p>
+        <button class="mt-4 w-full bg-green-600 hover:bg-green-700 transition text-white py-2 rounded-full">
+          Add to Cart
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-gray-900 text-gray-300 mt-16">
+    <div class="max-w-7xl mx-auto px-6 py-8 text-center">
+      <p class="text-sm">
+        © 2026 <span class="text-white font-semibold">Mandem Mart</span>.  
+        All rights reserved to BRDoubleEZY.
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
